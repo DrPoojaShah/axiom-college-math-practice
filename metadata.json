@@ -1,0 +1,8 @@
+{
+  "name": "Axiom — College Math Practice",
+  "description": "Practice college math at your own level. Choose a topic and difficulty, solve freshly generated problems with hints, get instant feedback, and see step-by-step solutions. Built by Dr. Pooja Shah, math instructor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
